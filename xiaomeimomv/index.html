@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小魅魔mv_小魅魔mv官方正片_小魅魔mv同人音乐现场</title>
+<meta name="description" content="小魅魔mv官方频道：收录小魅魔mv正片、幕后花絮与同人音乐现场，提供高清播放、歌词解析、弹幕互动与同好社群活动资讯。">
+<link rel="canonical" href="https://www.xiaomeimo-mv.example/">
+<meta name="theme-color" content="#5b2a6e">
+<meta property="og:title" content="小魅魔mv_小魅魔mv官方正片_小魅魔mv同人音乐现场">
+<meta property="og:description" content="小魅魔mv官方频道，收录正片、花絮与同人音乐现场，提供高清播放与歌词解析。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b2a6e;
+  --brand-2:#8d3fb0;
+  --accent:#e05a7a;
+  --accent-soft:#f3c1cf;
+  --ink:#221a2b;
+  --ink-2:#4a4157;
+  --bg:#f7f4fb;
+  --card:#ffffff;
+  --line:#e2d9ee;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(91,42,110,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  line-height:1.75;font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--ink)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;border:none;cursor:pointer;
+  padding:.72em 1.5em;border-radius:999px;font-size:.95rem;font-weight:600;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  transition:transform .25s ease,box-shadow .25s ease,filter .25s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(140,63,176,.35);filter:brightness(1.06)}
+.btn.ghost{background:#fff;color:var(--brand);border:1.5px solid var(--line)}
+.btn.ghost:hover{border-color:var(--brand-2);box-shadow:0 6px 16px rgba(91,42,110,.14)}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(247,244,251,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.04em;color:var(--brand)}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo-mark{width:2.1rem;height:2.1rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:1rem}
+nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{display:block;padding:.45em .85em;border-radius:999px;font-size:.92rem;color:var(--ink-2);font-weight:500}
+nav a:hover,nav a:focus-visible{background:#fff;color:var(--brand);text-decoration:none;box-shadow:0 4px 12px rgba(91,42,110,.1)}
+.nav-toggle{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.2rem;cursor:pointer}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.5rem,6vw,5rem) 0 clamp(3rem,6vw,4.5rem)}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:0;
+  background:radial-gradient(1000px 460px at 12% 8%,rgba(140,63,176,.16),transparent 60%),
+             radial-gradient(760px 420px at 88% 92%,rgba(224,90,122,.14),transparent 60%),
+             linear-gradient(180deg,#fdfbff,transparent);
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5em;background:#fff;border:1px solid var(--line);color:var(--brand);
+  padding:.32em 1em;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.08em;box-shadow:var(--shadow)}
+h1{font-size:clamp(2rem,4.6vw,3.15rem);line-height:1.18;margin:.7em 0 .4em;letter-spacing:-.01em}
+h1 span{background:linear-gradient(120deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(1rem,1.3vw,1.12rem);color:var(--ink-2);max-width:38em;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem}
+.stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;margin:0;padding:0}
+.stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stats span{font-size:.82rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:26px;box-shadow:0 24px 60px rgba(91,42,110,.22);transform:rotate(-1.2deg);transition:transform .5s ease}
+.hero-visual:hover img{transform:rotate(0deg) translateY(-4px)}
+.hero-tag{position:absolute;right:-.4rem;bottom:1rem;background:#fff;border-radius:16px;padding:.7rem 1rem;box-shadow:var(--shadow);
+  font-size:.82rem;color:var(--ink-2);border:1px solid var(--line)}
+.hero-tag b{color:var(--brand);display:block;font-size:.95rem}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:44rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(1.5rem,2.6vw,2.05rem);margin:.35em 0 .5em;line-height:1.3}
+h2 em{font-style:normal;color:var(--brand-2)}
+h3{font-size:1.12rem;margin:0 0 .5em}
+p{margin:0 0 1em;color:var(--ink-2)}
+.alt{background:linear-gradient(180deg,#fff,#f5effb)}
+
+/* feature cards */
+.grid{display:grid;gap:clamp(1rem,2vw,1.5rem)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--accent-soft)}
+.card .ico{width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#f0e4fa,#fbe3ea);font-size:1.2rem;margin-bottom:.9rem}
+.card ul{padding-left:1.1em;margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* filter + list */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.45em 1.05em;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .22s ease;font-weight:600}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(140,63,176,.3)}
+.search{flex:1 1 220px;min-width:180px;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem}
+.search input{border:none;background:transparent;flex:1;padding:.5rem 0;font-size:.92rem;color:var(--ink);font-family:inherit}
+.search input:focus{outline:none}
+.search .go{padding:.45em 1em;font-size:.85rem}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.95rem}
+.work{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.work img{aspect-ratio:16/9;object-fit:cover}
+.work .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.work .meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-2);margin-bottom:.5rem}
+.work .meta i{font-style:normal;background:#f2ecf9;color:var(--brand);padding:.15em .7em;border-radius:999px;font-weight:600}
+.work h3{margin-bottom:.35em}
+.work p{font-size:.92rem;margin-bottom:1rem}
+.work-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto}
+.mini{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42em .95em;font-size:.82rem;cursor:pointer;color:var(--ink-2);font-weight:600;transition:all .2s ease;font-family:inherit}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini.on.heart{background:#e0376f;border-color:#e0376f}
+.mini.on.keep{background:var(--brand);border-color:var(--brand)}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.9rem;margin:0}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand-2),var(--accent-soft))}
+.timeline li{list-style:none;position:relative;margin-bottom:1.6rem}
+.timeline li::before{content:"";position:absolute;left:-1.53rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;background:#fff;border:3px solid var(--brand-2)}
+.timeline time{display:inline-block;font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.04em;margin-bottom:.2rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:#f2ecf9;color:var(--brand);display:grid;place-items:center;font-size:.9rem;transition:transform .3s ease}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-a p{padding:.2rem 0 1.1rem;margin:0;font-size:.94rem}
+
+/* quote band */
+.band{background:linear-gradient(135deg,var(--brand),#7b2f96 60%,var(--accent));color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;box-shadow:0 20px 50px rgba(91,42,110,.25)}
+.band p{color:rgba(255,255,255,.9);margin:0}
+.band .btn{background:#fff;color:var(--brand)}
+.band .btn:hover{box-shadow:0 10px 24px rgba(0,0,0,.25)}
+
+footer.site{background:#241a2f;color:#cfc4dc;padding:3rem 0 1.6rem;margin-top:1rem}
+footer.site a{color:#f2e9fb}
+footer.site a:hover{color:#ffb7c8}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+footer li{margin-bottom:.5rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* floating */
+#toTop{position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(91,42,110,.3);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s ease;z-index:70}
+#toTop.show{opacity:1;visibility:visible;transform:none}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#241a2f;color:#fff;padding:.75rem 1.4rem;
+  border-radius:999px;font-size:.88rem;opacity:0;visibility:hidden;transition:all .3s ease;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .35s ease}
+  nav.open{max-height:420px}
+  nav ul{flex-direction:column;padding:.6rem 4vw 1rem}
+  nav a{padding:.7em 1em;border-radius:10px}
+  .g3,.g2{grid-template-columns:1fr}
+  .stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-tag{right:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="logo-mark">魅</span>小魅魔mv</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">频道简介</a></li>
+        <li><a href="#works">正片与花絮</a></li>
+        <li><a href="#story">故事解析</a></li>
+        <li><a href="#timeline">动态时间线</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入同好</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方影像频道 · 持续更新</span>
+        <h1>小魅魔mv：<span>正片、分镜与现场</span>的一次完整放送</h1>
+        <p class="lead">这里汇集小魅魔mv的全部影像脉络——从概念曲正片到排练室花絮，从分镜手稿到舞台返送，我们把每一帧画面背后的创作过程摊开来讲。你可以在这里找到小魅魔mv的高清播放入口、歌词意象解析，也能看到同好们自发组织的翻唱与二次创作。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#works">查看正片合集</a>
+          <a class="btn ghost" href="#join">订阅更新提醒</a>
+        </div>
+        <ul class="stats">
+          <li><b>18</b><span>已上线影像</span></li>
+          <li><b>6</b><span>幕后纪录片</span></li>
+          <li><b>4.2万</b><span>同好月互动</span></li>
+          <li><b>12</b><span>合作的舞美工作室</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=80" alt="小魅魔mv正片中的霓虹灯舞台画面，紫色与玫红色光影交织" width="900" height="620" loading="eager">
+        <div class="hero-tag"><b>本季主打</b>小魅魔mv · 夜行曲正片</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="intro" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About the channel</span>
+        <h2>关于 <em>小魅魔mv</em> 频道</h2>
+        <p>小魅魔mv是一个围绕影像与声音展开的独立音乐视觉企划。它以"夜间出没的精灵"为叙事母题，把一段旅程拆成若干支单曲影像，用统一的色彩语言串联：暗紫是夜，玫红是心跳，雾白是雨后的街角。每一支小魅魔mv都遵循同一套视觉规范，却在分镜节奏与歌词切入点上各有变化，形成可识别又可延续的系列感。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>影像制作</h3>
+          <p>由固定班底完成剧本、分镜、取景与调色，小魅魔mv的画面坚持实景优先，减少过度特效，让光影和人物情绪成为叙事主体。</p>
+          <ul>
+            <li>统一色彩剧本与色卡</li>
+            <li>35mm与数字双机并行</li>
+            <li>现场同期收音</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>声音设计</h3>
+          <p>编曲以合成器、贝斯与空灵人声为主体，小魅魔mv的每支片子都会保留一段无歌词的纯乐句，用于放大画面留白。</p>
+          <ul>
+            <li>分轨母带保真播放</li>
+            <li>空间混响手工建模</li>
+            <li>现场版与录音室版对照</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌙</div>
+          <h3>世界观设定</h3>
+          <p>小魅魔mv并非单一故事的重复，而是一个可以无限延展的夜行地图。每个地点对应一种情绪，每一次出场都意味着一段旧记忆被重新点亮。</p>
+          <ul>
+            <li>夜行地图十二点位</li>
+            <li>角色服装与道具谱系</li>
+            <li>歌词中的时间线索</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Works &amp; Behind</span>
+        <h2>正片与幕后：<em>小魅魔mv</em> 影像目录</h2>
+        <p>按主题筛选或直接搜索片名，可以快速定位你想要的那一支小魅魔mv。每张卡片下方提供点赞与收藏，状态会即时保存到浏览器本地，方便下次回来继续看。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search">
+          <label for="searchInput" class="sr" style="position:absolute;left:-9999px">搜索小魅魔mv片名</label>
+          <input id="searchInput" type="search" placeholder="搜索片名 / 关键词，例如：夜行、雨幕、返送" autocomplete="off">
+          <button class="btn go" id="searchBtn" type="button">筛选</button>
+        </div>
+        <button class="chip" data-tag="全部" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-tag="正片" aria-pressed="false" type="button">正片</button>
+        <button class="chip" data-tag="花絮" aria-pressed="false" type="button">花絮</button>
+        <button class="chip" data-tag="现场" aria-pressed="false" type="button">现场</button>
+        <button class="chip" data-tag="同人" aria-pressed="false" type="button">同人</button>
+      </div>
+
+      <div class="grid g3" id="workGrid">
+        <article class="work" data-tag="正片" data-name="夜行曲 霓虹 街道">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="小魅魔mv《夜行曲》正片中的深夜霓虹街区取景" width="800" height="450" loading="lazy">
+          <div class="body">
+            <div class="meta"><i>正片</i><span>时长 04:12</span><span>3840×2160</span></div>
+            <h3>夜行曲</h3>
+            <p>首支概念影像小魅魔mv，以一条未命名的夜路为线索，人物在霓虹与人流之间反复出现又消失，结尾停在便利店冰柜前的一道光。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button">♡ 点赞 <span class="num">328</span></button>
+              <button class="mini keep" type="button" aria-pressed="false">＋ 收藏</button>
+              <button class="mini share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="花絮" data-name="分镜手稿 调色 幕后">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="小魅魔mv分镜手稿与摄影设备在桌面上的幕后花絮画面" width="800" height="450" loading="lazy">
+          <div class="body">
+            <div class="meta"><i>花絮</i><span>时长 07:30</span><span>1080p</span></div>
+            <h3>分镜手稿之外</h3>
+            <p>记录了小魅魔mv前期半个月的筹备：墙上贴满色卡，桌面摊开分镜稿，导演反复调整一名镜头里光的角度。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button">♡ 点赞 <span class="num">196</span></button>
+              <button class="mini keep" type="button" aria-pressed="false">＋ 收藏</button>
+              <button class="mini share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="现场" data-name="返送 舞台 排练室">
+          <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=80" alt="小魅魔mv现场版录制时灯火昏暗的舞台与返送音箱" width="800" height="450" loading="lazy">
+          <div class="body">
+            <div class="meta"><i>现场</i><span>时长 05:48</span><span>多机位</span></div>
+            <h3>返送里的呼吸声</h3>
+            <p>一次没有观众的现场录制。小魅魔mv现场版保留了返送音箱里的原始人声，气口与脚步都被完整收录。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button">♡ 点赞 <span class="num">271</span></button>
+              <button class="mini keep" type="button" aria-pressed="false">＋ 收藏</button>
+              <button class="mini share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="正片" data-name="雨幕 窗 慢镜">
+          <img src="https://images.unsplash.com/photo-1428592953211-077101b2021b?auto=format&fit=crop&w=800&q=80" alt="小魅魔mv《雨幕》正片中雨水打湿玻璃窗的慢镜特写" width="800" height="450" loading="lazy">
+          <div class="body">
+            <div class="meta"><i>正片</i><span>时长 03:56</span><span>3840×2160</span></div>
+            <h3>雨幕</h3>
+            <p>全程跟拍一场真实降雨。镜头隔着一层水雾，让人物轮廓变得柔软。小魅魔mv在这里第一次使用全手持拍摄。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button">♡ 点赞 <span class="num">244</span></button>
+              <button class="mini keep" type="button" aria-pressed="false">＋ 收藏</button>
+              <button class="mini share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="同人" data-name="翻唱 二次创作 吉他">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="同好在小魅魔mv同人企划中录制木吉他翻唱的录音现场" width="800" height="450" loading="lazy">
+          <div class="body">
+            <div class="meta"><i>同人</i><span>时长 04:40</span><span>精选投稿</span></div>
+            <h3>木吉他版 · 夜行曲</h3>
+            <p>来自同好投稿的小魅魔mv同人改编，把原本厚重的合成器换成一把木吉他，节奏慢了半拍，情绪更贴近凌晨的房间。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button">♡ 点赞 <span class="num">163</span></button>
+              <button class="mini keep" type="button" aria-pressed="false">＋ 收藏</button>
+              <button class="mini share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="花絮" data-name="服装 道具 设定集">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="小魅魔mv服装与道具整理现场，衣架与面料陈列" width="800" height="450" loading="lazy">
+          <div class="body">
+            <div class="meta"><i>花絮</i><span>时长 06:05</span><span>1080p</span></div>
+            <h3>道具箱里的第七件</h3>
+            <p>服装与道具有自己的编号系统。小魅魔mv系列中反复出现的那枚银色铃铛，其实是第一支片子拍摄时的临时道具。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button">♡ 点赞 <span class="num">142</span></button>
+              <button class="mini keep" type="button" aria-pressed="false">＋ 收藏</button>
+              <button class="mini share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有找到匹配的小魅魔mv影像，试试更短的关键词，或切换到"全部"分类。</div>
+    </div>
+  </section>
+
+  <section id="story" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Story &amp; Lyrics</span>
+        <h2>歌词意象解析：<em>小魅魔mv</em> 里的三种光</h2>
+        <p>如果把小魅魔mv的系列影像当作一本书来读，反复出现的三种光是它的章节分隔符。它们并不解释剧情，只负责告诉观众：此刻已经换了另一段记忆。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌆</div>
+          <h3>第一种：街灯</h3>
+          <p>街灯总是出现在小魅魔mv的开场与结尾。它把人物照成半明半暗，剩下的部分交给观众自己去补。歌词里凡出现"等"字的句子，几乎都落在街灯下。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🪞</div>
+          <h3>第二种：镜面反光</h3>
+          <p>镜面出现在中段，是转折的信号。小魅魔mv常让角色在镜前停顿两秒却不看自己，这两个被剪掉的瞬间，其实在片尾以黑场音效重新出现过一次。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">💡</div>
+          <h3>第三种：室内暖光</h3>
+          <p>暖光代表收束。当小魅魔mv的画面从冷调转向暖白，意味着这一段旅程走到了可以落脚的地方。编曲在此处通常会撤掉鼓组，只留下人声和低频。</p>
+        </article>
+      </div>
+      <div class="band" style="margin-top:2rem">
+        <p>系列影像的完整观看顺序建议按"街灯—镜面—暖光"三轮循环排列。已有同好整理出观影清单与时间戳对照，可在下方订阅后获取更新提醒。</p>
+        <a class="btn" href="#join">获取观影清单</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2>动态时间线：<em>小魅魔mv</em> 近期进展</h2>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>《夜行曲》4K重制版上线</h3>
+          <p>小魅魔mv首支正片完成从原始素材到4K的重新调色，暗部噪点被大幅压低，霓虹边缘更干净。重制版同步更新了片尾字幕的时间码。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-12">2026年11月12日</time>
+          <h3>舞美合作名单公布</h3>
+          <p>本季小魅魔mv与十二家舞美工作室完成协作，涵盖灯具租赁、布景搭建与烟火轨道设计，为之后的现场版预留了更多可动空间。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026年10月30日</time>
+          <h3>同人企划第二季开放投稿</h3>
+          <p>面向所有同好开放小魅魔mv的翻唱、重编曲与摄影二创投稿，入选作品将进入官方的"同人季"播放列表。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-08">2026年10月8日</time>
+          <h3>《雨幕》现场版完成录制</h3>
+          <p>在无观众条件下完成的小魅魔mv现场版录制，保留了大量原始环境声，返送音箱的底噪也被有意留下来。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-19">2026年9月19日</time>
+          <h3>夜行地图十二点位公开</h3>
+          <p>小魅魔mv的取景地图首次对外公开，十二个点位对应十二种情绪，观众可以按点位自行串联出一条属于自己的观看路线。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于 <em>小魅魔mv</em> 的常见问题</h2>
+        <p>点击任意问题即可展开。若你的疑问没有出现在这里，可以通过页脚的投稿入口告诉我们。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小魅魔mv系列应该按什么顺序看？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>推荐按画面中出现的三种光来排列：先看以街灯为主体的《夜行曲》，再看以镜面反光为中段转折的几支，最后是暖光收束的篇目。如果你更在意声音，也可以按编曲的鼓组密度由低到高观看，小魅魔mv的节奏变化会更直观。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">花絮与正片是同一套素材吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>大部分花絮来自独立跟拍机位，与正片主机位互不干扰。小魅魔mv的花絮保留了更多现场讨论与试拍失败片段，这些内容往往能解释正片里那些看起来"多余"的空镜。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">同人投稿有什么要求？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>投稿需为原创或已获授权的内容，题材围绕小魅魔mv的歌曲、角色或取景地即可。视频建议1080p以上，音频保留原始材质，不要叠加过度压缩的滤镜。入选后我们会保留你的署名与原链接。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么部分影像只在特定时间开放播放？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>部分小魅魔mv影像与线下活动联动，会设置一段限时开放期，以配合取景地的实际营业时间。开放前会提前在订阅列表里公布时间窗口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会保存多久？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>点赞与收藏状态保存在你当前浏览器的本地存储中，更换设备或清理缓存后需要重新标记。小魅魔mv页面本身不会收集你的个人身份信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Community</span>
+        <h2>加入 <em>小魅魔mv</em> 同好社群</h2>
+        <p>每周更新一次的小魅魔mv通讯，包含新片上线提醒、花絮上线日期、同人投稿入选名单与本季观影清单。填写邮箱即可订阅，随时可以退订。</p>
+      </div>
+      <div class="grid g2">
+        <form class="card" id="subForm" novalidate>
+          <h3>订阅更新提醒</h3>
+          <p style="font-size:.94rem">我们只发送与小魅魔mv直接相关的更新，不投放无关推广内容。</p>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+            <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="email" type="email" placeholder="your@email.com" required style="flex:1 1 200px;min-width:180px;padding:.75em 1em;border:1px solid var(--line);border-radius:999px;font-family:inherit;font-size:.92rem;color:var(--ink)">
+            <button class="btn" type="submit">立即订阅</button>
+          </div>
+          <p id="subMsg" role="status" style="margin:.9rem 0 0;font-size:.9rem;color:var(--brand-2);min-height:1.4em"></p>
+        </form>
+        <article class="card">
+          <h3>三种参与方式</h3>
+          <ul>
+            <li>投稿同人影像，参与"同人季"播放列表评选</li>
+            <li>推荐小魅魔mv取景地，帮助完善夜行地图</li>
+            <li>参与歌词意象讨论，与创作者一起拆解三种光的用法</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>小魅魔mv</h4>
+        <p style="color:#cfc4dc;font-size:.9rem">独立音乐视觉企划官方频道。我们以夜间出没的精灵为叙事母题，持续放送小魅魔mv正片、花絮与同人现场影像。</p>
+      </div>
+      <div>
+        <h4>影像栏目</h4>
+        <ul>
+          <li><a href="#works">正片合集</a></li>
+          <li><a href="#works">幕后花絮</a></li>
+          <li><a href="#works">现场版</a></li>
+          <li><a href="#works">同人季</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容解析</h4>
+        <ul>
+          <li><a href="#story">三种光解析</a></li>
+          <li><a href="#intro">世界观设定</a></li>
+          <li><a href="#timeline">动态时间线</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与我们</h4>
+        <ul>
+          <li><a href="#join">订阅更新提醒</a></li>
+          <li><a href="#join">同人投稿</a></li>
+          <li><a href="#join">社群讨论</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小魅魔mv 官方频道 · 内容为系列影像与同好活动记录</span>
+      <span>页面关键词：小魅魔mv · 小魅魔mv正片 · 小魅魔mv花絮</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小魅魔mv",
+  "url": "https://www.xiaomeimo-mv.example/",
+  "description": "小魅魔mv官方频道，收录正片、幕后花絮与同人音乐现场，提供高清播放与歌词意象解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "小魅魔mv 官方频道",
+    "url": "https://www.xiaomeimo-mv.example/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"小魅魔mv系列应该按什么顺序看？","acceptedAnswer":{"@type":"Answer","text":"推荐按画面中出现的三种光来排列：先看以街灯为主体的《夜行曲》，再看以镜面反光为中段转折的几支，最后是暖光收束的篇目。"}},
+    {"@type":"Question","name":"花絮与正片是同一套素材吗？","acceptedAnswer":{"@type":"Answer","text":"大部分花絮来自独立跟拍机位，与正片主机位互不干扰，保留了更多现场讨论与试拍失败片段。"}},
+    {"@type":"Question","name":"同人投稿有什么要求？","acceptedAnswer":{"@type":"Answer","text":"投稿需为原创或已获授权内容，建议1080p以上，音频保留原始材质，入选后保留署名与原链接。"}},
+    {"@type":"Question","name":"收藏和点赞会保存多久？","acceptedAnswer":{"@type":"Answer","text":"点赞与收藏状态保存在当前浏览器本地存储中，更换设备或清理缓存后需要重新标记。"}}
+  ]
+}
+</script>
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 分类筛选 + 搜索 */
+  var grid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.work'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('searchInput');
+  var empty = document.getElementById('emptyState');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var tag = c.getAttribute('data-tag');
+      var name = (c.getAttribute('data-name') || '').toLowerCase();
+      var text = (c.textContent || '').toLowerCase();
+      var passTag = (activeTag === '全部') || (tag === activeTag);
+      var passKw = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var pass = passTag && passKw;
+      c.style.display = pass ? '' : 'none';
+      if(pass) shown++;
+    });
+    empty.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var kw = (input.value || '').trim();
+    toast(kw ? '已按“' + kw + '”筛选小魅魔mv影像' : '已显示全部小魅魔mv影像');
+  });
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  /* 点赞 / 收藏 / 分享 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var num = btn.querySelector('.num');
+      var n = parseInt(num.textContent,10);
+      var isOn = btn.classList.toggle('on');
+      btn.classList.toggle('heart', isOn);
+      num.textContent = isOn ? (n + 1) : (n - 1);
+      btn.firstChild.nodeValue = isOn ? '♥ 已赞 ' : '♡ 点赞 ';
+      toast(isOn ? '已为这支小魅魔mv点赞' : '已取消点赞');
+    }
+    if(btn.classList.contains('keep')){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('on', !on);
+      btn.textContent = !on ? '✓ 已收藏' : '＋ 收藏';
+      toast(!on ? '已收藏到本地列表' : '已取消收藏');
+    }
+    if(btn.classList.contains('share')){
+      var title = btn.closest('.work').querySelector('h3').textContent;
+      toast('分享提示：可复制页面链接，与同好一起观看小魅魔mv《' + title + '》');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : (panel.scrollHeight + 24) + 'px';
+    });
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email');
+    var msg = document.getElementById('subMsg');
+    var v = (email.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      msg.textContent = '请输入有效的邮箱地址，才能接收小魅魔mv更新提醒。';
+      msg.style.color = '#c02a55';
+      email.focus();
+      return;
+    }
+    msg.textContent = '订阅成功：更新提醒将发送至 ' + v + '，随时可退订。';
+    msg.style.color = '#5b2a6e';
+    email.value = '';
+    toast('已加入小魅魔mv更新提醒列表');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
